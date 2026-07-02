@@ -1,0 +1,24 @@
+{
+  "name": "mentormesh",
+  "version": "1.0.0",
+  "description": "A dynamic micro-mentoring platform that matches mentors and mentees based on skills, aspirations, and availability",
+  "main": "src/api/index.js",
+  "scripts": {
+    "dev": "cd src/frontend && npm run dev",
+    "dev:api": "cd src/api && npm run dev",
+    "build": "cd src/frontend && npm run build",
+    "build:api": "cd src/api && npm run build",
+    "test": "jest --coverage",
+    "test:unit": "jest tests/unit --coverage",
+    "test:integration": "jest tests/integration",
+    "test:e2e": "cypress run",
+    "lint": "eslint src/**/*.js src/**/*.ts",
+    "lint:fix": "eslint src/**/*.js src/**/*.ts --fix",
+    "typecheck": "tsc --noEmit",
+    "deploy:dev": "cd infra && cdk deploy --profile dev",
+    "deploy:prod": "cd infra && cdk deploy --profile prod"
+  },
+  "keywords": ["mentoring", "micro-mentoring", "learning", "skills", "matching"],
+  "author": "MentorMesh Team",
+  "license": "MIT"
+}
